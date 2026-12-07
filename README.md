@@ -78,4 +78,5 @@ git push origin main
 Proyecto desarrollado aplicando conceptos de Big Data, Python y bases de datos NoSQL.
 
 Edinson David Chuquilín Hernández 
+
 Fecha: 07.12.2026
